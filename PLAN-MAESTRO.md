@@ -1,5 +1,7 @@
 # Plan Maestro · Castillo Jokxer
 
+[Vista visual: Recorrido por el Castillo](README.md#recorrido-por-el-castillo)
+
 [Inicio](README.md) · [Historia](docs/historia.md) · [Recorrido visual](docs/castillo.md) · [Guía para jugar](docs/jugar.md)
 
 **Objetivo:** construir un mundo cooperativo de supervivencia en el que un castillo costero sirva de punto de encuentro, exploración y misiones. **Estado:** proyecto pausado; esta página no anuncia un servidor abierto ni una descarga del mundo.

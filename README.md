@@ -16,6 +16,21 @@ Soy Kelvin César Del Castillo Torres, **Jokxer**. Construí un castillo costero
 
 **Estado:** desarrollo pausado. En el historial constan edificaciones y pruebas de juego; las misiones propias, NPC personalizados y economía del Castillo siguen en diseño. Esta vitrina no anuncia un servidor público ni distribuye una copia del mundo.
 
+
+## Recorrido por el Castillo
+
+![Tres edificios que aparecen en capturas: Biblioteca, Almacén Comunitario y Sala de Trofeos. La secuencia es de lectura, no una ruta a escala.](./assets/diagramas/recorrido-castillo.svg)
+
+Tres edificios con capturas del mundo. Las imágenes muestran construcciones, no el estado actual del servidor ni misiones ya disponibles.
+
+
+| Biblioteca | Almacén Comunitario | Sala de Trofeos |
+|---|---|---|
+| [![Captura real de la Biblioteca](assets/captura-biblioteca.webp)](assets/captura-biblioteca.webp) | [![Captura real del Almacén Comunitario](assets/captura-almacen.webp)](assets/captura-almacen.webp) | [![Captura real de la Sala de Trofeos](assets/captura-trofeos.webp)](assets/captura-trofeos.webp) |
+
+[Capturas, planos y distinción entre ambos](docs/castillo.md) · [Historia y etapas](PLAN-MAESTRO.md)
+
+
 > El nombre «Servidor MineCraft» viene de la etapa inicial con Minecraft Java/Fabric. El mundo que presenta esta vitrina está documentado en **Luanti con Mineclonia**, que utiliza un cliente distinto.
 
 [Volver al perfil de Jokxer](https://github.com/jokxer8#castillo-jokxer)
