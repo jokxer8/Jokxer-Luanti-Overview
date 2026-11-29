@@ -10,4 +10,4 @@
 
 El siguiente paso de diseño es terminar de situar los edificios, probar el recorrido y ensayar una sola misión antes de añadir más sistemas.
 
-[Ver el Castillo](castillo.md) · [Volver al inicio](../README.md)
+[Estado y evidencias](estado-y-evidencias.md) · [Ver el Castillo](castillo.md) · [Volver al inicio](../README.md)

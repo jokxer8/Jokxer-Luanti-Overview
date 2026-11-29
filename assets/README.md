@@ -12,6 +12,7 @@ Los archivos con prefijo `captura-` muestran el mundo construido. Los archivos c
 | [Sala de Trofeos](captura-trofeos.webp) | Vitrinas laterales y armaduras. |
 | [Plano del castillo](plano-castillo.webp) | Diseño del recinto y de sus zonas. |
 | [Plano de la biblioteca](plano-biblioteca.webp) | Propuesta de volumen, distribución y materiales. |
+| [Diagrama del recorrido](diagramas/recorrido-castillo.svg) | Orden de lectura de capturas, no trayecto a escala. |
 | [Banner](banner.svg) | Portada del repositorio. |
 
 [Recorrido visual](../docs/castillo.md) · [Índice de documentos](../docs/README.md) · [Volver al inicio](../README.md)

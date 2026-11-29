@@ -5,6 +5,7 @@ Elige una ruta según lo que quieras ver o hacer. Las guías de instalación son
 | Ruta | Documento |
 | --- | --- |
 | Conocer el proyecto | [Historia y decisiones](historia.md) |
+| Distinguir prueba, diseño y pendiente | [Estado y evidencias](estado-y-evidencias.md) |
 | Ver la obra | [Recorrido por el Castillo](castillo.md) |
 | Jugar en local o entrar en un servidor | [Guía para jugadores](jugar.md) |
 | Montar un mundo para tu grupo | [Guía para anfitriones](servidor.md) |
