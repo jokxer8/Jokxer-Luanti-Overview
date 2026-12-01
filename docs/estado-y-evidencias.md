@@ -14,3 +14,11 @@ Este registro distingue lo que se ve, lo que quedó consignado históricamente y
 | NPC, misiones y economía | [Plan Maestro](../PLAN-MAESTRO.md) | El edificio de la Casa de Misiones y el sistema de juego son entregas distintas. El sistema propio sigue en diseño. |
 
 Para reproducir el aprendizaje sin tocar el Castillo, crea una partida en [la guía de jugadores](jugar.md) o realiza un ensayo local con [la guía de anfitriones](servidor.md).
+
+## Cómo comparar una captura y un plano
+
+1. Abre las [capturas reales](castillo.md#capturas-reales-del-mundo) y busca la biblioteca y sus zonas exteriores.
+2. Abre los [planos conceptuales](castillo.md#planos-conceptuales). Elige un elemento reconocible y anota qué cambió entre el dibujo y lo visible. Marca «no visible» cuando la perspectiva no permita comprobarlo.
+3. Contrasta las misiones con el [Plan Maestro](../PLAN-MAESTRO.md#qué-se-hizo-y-qué-falta). Ver un edificio terminado no demuestra que su NPC, misión o recompensa estén funcionando.
+
+Este ejercicio no requiere instalar nada ni acceder al servidor.
