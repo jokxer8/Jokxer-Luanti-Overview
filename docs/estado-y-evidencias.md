@@ -8,7 +8,7 @@ Este registro distingue lo que se ve, lo que quedó consignado históricamente y
 | --- | --- | --- |
 | Recinto, biblioteca, almacén y trofeos | [Cuatro capturas tomadas en el juego](castillo.md#capturas-reales-del-mundo) | Muestran obra visible en una fase. No certifican accesos, permisos ni estado actual del servidor. |
 | Recinto y biblioteca | [Dos planos conceptuales](castillo.md#planos-conceptuales) | Dimensiones, numeración, rutas y funciones son referencias; no todas se construyeron. La numeración de la Casa de Misiones cambió después del dibujo. |
-| Orden del recorrido | [Diagrama](../assets/diagramas/recorrido-castillo.svg) | Sugiere un orden de lectura de las tres capturas, no una ruta a escala ni una guía de desplazamiento. |
+| Orden del recorrido | [Diagrama](../assets/diagramas/recorrido-castillo.svg) | Ordena tres vistas por edificio. La vista aérea es la cuarta captura y aporta contexto; el diagrama no es una ruta a escala. |
 | Motor y entrada al juego | [Historia técnica](historia.md) | El uso histórico de Luanti con Mineclonia es distinto de la etapa Minecraft Java/Fabric. No demuestra compatibilidad entre formatos ni acceso actual. |
 | Recuperación y apertura | [Siguiente resultado verificable](../PLAN-MAESTRO.md#qué-se-hizo-y-qué-falta) | Faltan evidencias públicas de restauración del mundo completo y de una reapertura. El montaje de prueba de la guía es para un mundo propio. |
 | NPC, misiones y economía | [Plan Maestro](../PLAN-MAESTRO.md) | El edificio de la Casa de Misiones y el sistema de juego son entregas distintas. El sistema propio sigue en diseño. |

@@ -12,6 +12,10 @@
 3. Selecciona Mineclonia y crea un mundo nuevo. Esta opción inicia tu propia partida, no una copia del Castillo.
 4. Prueba lo básico: moverte con **WASD**, saltar con **Espacio** y abrir el inventario con **I**. Puedes cambiar las teclas en el menú.
 
+### Comprueba tu primera partida
+
+Coloca un bloque reconocible cerca del inicio, sal al menú y vuelve a abrir **el mismo mundo**. Si el bloque sigue ahí, comprobaste que tu mundo local guarda cambios. No acredita nada sobre el Castillo. Si no lo ves, revisa el nombre del mundo y el lugar al que regresaste.
+
 ## Entrar en un servidor
 
 - **¿Por qué?** El anfitrión conserva el mundo compartido; tú te conectas desde tu equipo.
