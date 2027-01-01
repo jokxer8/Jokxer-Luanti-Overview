@@ -2,6 +2,8 @@
 
 # Castillo Jokxer · Jokxer-Luanti
 
+**Vitrina pública · juego** · [Mapa de proyectos Jokxer](https://github.com/jokxer8/jokxer8/blob/main/docs/MAPA-DE-PROYECTOS.md) · [Recorrido visual](docs/castillo.md) · [Infraestructura HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview)
+
 Soy Kelvin César Del Castillo Torres, **Jokxer**. Construí un castillo costero como punto de encuentro para un mundo cooperativo de supervivencia. El proyecto combina dos trabajos: administrar un servidor de juego propio y diseñar un mundo donde explorar, construir y, más adelante, completar misiones.
 
 | ¿Qué quieres hacer? | Empieza aquí |
