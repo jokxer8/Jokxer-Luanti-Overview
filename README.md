@@ -33,8 +33,8 @@ Tres edificios con capturas del mundo. Las imágenes muestran construcciones, no
 
 
 | Biblioteca | Almacén Comunitario | Sala de Trofeos |
-|---|---|---|
-| [![Captura real de la Biblioteca](assets/captura-biblioteca.webp)](assets/captura-biblioteca.webp) | [![Captura real del Almacén Comunitario](assets/captura-almacen.webp)](assets/captura-almacen.webp) | [![Captura real de la Sala de Trofeos](assets/captura-trofeos.webp)](assets/captura-trofeos.webp) |
+| :---: | :---: | :---: |
+| [<img src="assets/captura-biblioteca.webp" width="240" alt="Captura real de la Biblioteca">](assets/captura-biblioteca.webp) | [<img src="assets/captura-almacen.webp" width="240" alt="Captura real del Almacén Comunitario">](assets/captura-almacen.webp) | [<img src="assets/captura-trofeos.webp" width="240" alt="Captura real de la Sala de Trofeos">](assets/captura-trofeos.webp) |
 
 [Capturas, planos y distinción entre ambos](docs/castillo.md) · [Historia y etapas](PLAN-MAESTRO.md)
 
